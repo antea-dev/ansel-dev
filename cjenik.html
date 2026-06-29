@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cjenik | Ansel</title>
+    <meta
+      name="description"
+      content="Cjenik izrade web stranica, održavanja i mjesečne pretplate."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-light" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="pocetna.html" aria-label="Ansel početna"
+        ><span class="brand-mark"
+          ><img src="assets/ansel-logo-mark.png" alt="" /></span
+        ><span>Ansel</span></a
+      >
+      <nav class="nav-links" aria-label="Glavna navigacija">
+        <a href="usluge.html">Usluge</a>
+        <a href="cjenik.html">Cjenik</a>
+        <a href="ugostiteljstvo.html">Za ugostiteljstvo</a>
+        <a href="predlosci.html">Predlošci</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a class="header-cta" href="kontakt.html">Zatraži ponudu</a>
+    </header>
+
+    <main>
+      <section class="page-hero section-shell">
+        <p class="eyebrow reveal">Cjenik</p>
+        <h1 class="reveal">Odaberite tempo i budžet koji vam odgovara.</h1>
+        <p class="hero-lead reveal">
+          Cijene su početne i ovise o sadržaju, broju stranica, integracijama i
+          tome koliko je dizajn personaliziran.
+        </p>
+      </section>
+
+      <section class="section-shell">
+        <div class="comparison reveal">
+          <div class="comparison-row comparison-head">
+            <span>Opcija</span>
+            <span>Početna cijena</span>
+            <span>Vrijeme izrade</span>
+            <span>Najbolje za</span>
+          </div>
+          <div class="comparison-row">
+            <span>Gotov predložak</span>
+            <strong>od 249 €</strong>
+            <span>2-5 dana</span>
+            <span>Novi obrti i mali budžeti</span>
+          </div>
+          <div class="comparison-row">
+            <span>Custom web</span>
+            <strong>od 490 €</strong>
+            <span>1-4 tjedna</span>
+            <span>Tvrtke koje žele jedinstven dizajn</span>
+          </div>
+          <div class="comparison-row">
+            <span>Pretplata</span>
+            <strong>od 59 €/mj</strong>
+            <span>5-15 dana</span>
+            <span>Bez velikog početnog troška</span>
+          </div>
+          <div class="comparison-row">
+            <span>QR cjenik</span>
+            <strong>od 59 €</strong>
+            <span>3-10 dana</span>
+            <span>Kafići, restorani i barovi</span>
+          </div>
+        </div>
+
+        <div class="pricing-tabs" role="tablist" aria-label="Kategorije cijena">
+          <button
+            class="tab-button active"
+            data-tab="jednokratno"
+            type="button"
+          >
+            Jednokratna izrada
+          </button>
+          <button class="tab-button" data-tab="ugostiteljstvo" type="button">
+            Za ugostiteljstvo
+          </button>
+          <button class="tab-button" data-tab="odrzavanje" type="button">
+            Održavanje
+          </button>
+          <button class="tab-button" data-tab="pretplata" type="button">
+            Pretplata
+          </button>
+        </div>
+
+        <div class="pricing-panel active" id="jednokratno">
+          <article class="price-card reveal">
+            <h3>Landing Page</h3>
+            <p class="price">od 490 €</p>
+            <ul>
+              <li>Moderan dizajn</li>
+              <li>Responsive izvedba</li>
+              <li>Kontakt forma</li>
+              <li>Google Maps</li>
+              <li>SEO osnove</li>
+              <li>Optimizacija brzine</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Landing%20Page"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card highlighted reveal">
+            <div class="badge">Najtraženije</div>
+            <h3>Poslovna web stranica</h3>
+            <p class="price">od 890 €</p>
+            <ul>
+              <li>Do 6 podstranica</li>
+              <li>Sve iz Landing Page paketa</li>
+              <li>Galerija</li>
+              <li>FAQ</li>
+              <li>Blog po želji</li>
+              <li>Animacije</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Poslovna%20web%20stranica"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <h3>Premium web stranica</h3>
+            <p class="price">od 1.490 €</p>
+            <ul>
+              <li>Potpuno custom dizajn</li>
+              <li>Napredne funkcionalnosti</li>
+              <li>Višejezničnost</li>
+              <li>CMS po potrebi</li>
+              <li>Integracije</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Premium%20web%20stranica"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <div class="badge">Za ugostitelje</div>
+            <h3>QR cjenik</h3>
+            <p class="price">od 59 €</p>
+            <ul>
+              <li>Basic, Standard ili Premium paket</li>
+              <li>QR kod i digitalni cjenik</li>
+              <li>Optimizirano za mobitel</li>
+              <li>Opcije za više jezika i akcije</li>
+              <li>Održavanje od 10 €/mj</li>
+            </ul>
+            <a class="button primary card-action" href="ugostiteljstvo.html"
+              >Pogledaj pakete</a
+            >
+          </article>
+        </div>
+
+        <div class="pricing-panel" id="ugostiteljstvo">
+          <article class="price-card reveal">
+            <h3>Basic</h3>
+            <p class="price">59 €</p>
+            <ul>
+              <li>QR kod</li>
+              <li>Digitalni cjenik</li>
+              <li>Jedna stranica</li>
+              <li>Optimizirano za mobitel</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=QR%20cjenik%20Basic"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card highlighted reveal">
+            <div class="badge">Za većinu lokala</div>
+            <h3>Standard</h3>
+            <p class="price">129 €</p>
+            <ul>
+              <li>Sve iz Basic</li>
+              <li>Moderan dizajn</li>
+              <li>Kategorije: kava, pića, hrana...</li>
+              <li>Logo i boje lokala</li>
+              <li>Galerija</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=QR%20cjenik%20Standard"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <h3>Premium</h3>
+            <p class="price">249 €</p>
+            <ul>
+              <li>Sve iz Standard</li>
+              <li>Više jezika</li>
+              <li>Isticanje akcija</li>
+              <li>Kontakt i lokacija</li>
+              <li>Brze izmjene</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=QR%20cjenik%20Premium"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <div class="badge">Mjesečno</div>
+            <h3>QR održavanje</h3>
+            <p class="price">od 10 €/mj</p>
+            <ul>
+              <li>10 €/mj: do 2 izmjene cjenika</li>
+              <li>20 €/mj: neograničene manje izmjene</li>
+              <li>30 €/mj: prioritetna podrška i dodatne promjene</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=QR%20odr%C5%BEavanje"
+              >Odaberi održavanje</a
+            >
+          </article>
+        </div>
+
+        <div class="pricing-panel" id="odrzavanje">
+          <article class="price-card reveal">
+            <h3>Basic</h3>
+            <p class="price">19 €/mj</p>
+            <ul>
+              <li>Backup</li>
+              <li>Sigurnosne nadogradnje</li>
+              <li>Monitoring</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Odr%C5%BEavanje%20Basic"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card highlighted reveal">
+            <div class="badge">Dobar balans</div>
+            <h3>Standard</h3>
+            <p class="price">39 €/mj</p>
+            <ul>
+              <li>Sve iz Basic paketa</li>
+              <li>30 min izmjena mjesečno</li>
+              <li>Redovna provjera forme</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Odr%C5%BEavanje%20Standard"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <h3>Premium</h3>
+            <p class="price">69 €/mj</p>
+            <ul>
+              <li>Sve iz Standard paketa</li>
+              <li>2 sata izmjena</li>
+              <li>Prioritetna podrška</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Odr%C5%BEavanje%20Premium"
+              >Odaberi paket</a
+            >
+          </article>
+        </div>
+
+        <div class="pricing-panel" id="pretplata">
+          <article class="price-card reveal">
+            <h3>Starter</h3>
+            <p class="price">59 €/mj</p>
+            <ul>
+              <li>Web stranica</li>
+              <li>Hosting, domena i SSL</li>
+              <li>Održavanje i backup</li>
+              <li>Sigurnost</li>
+              <li>1 izmjena mjesečno</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Pretplata%20Starter"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card highlighted reveal">
+            <div class="badge">Za rast</div>
+            <h3>Business</h3>
+            <p class="price">89 €/mj</p>
+            <ul>
+              <li>Sve iz Starter paketa</li>
+              <li>3 izmjene mjesečno</li>
+              <li>SEO</li>
+              <li>Google Business pomoć</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Pretplata%20Business"
+              >Odaberi paket</a
+            >
+          </article>
+          <article class="price-card reveal">
+            <h3>Premium</h3>
+            <p class="price">129 €/mj</p>
+            <ul>
+              <li>Sve iz Business paketa</li>
+              <li>Neograničene manje izmjene</li>
+              <li>Prioritetna podrška</li>
+            </ul>
+            <a
+              class="button primary card-action"
+              href="kontakt.html?usluga=Pretplata%20Premium"
+              >Odaberi paket</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Ansel</span>
+      <span>Frontend programiranje i izrada web stranica</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

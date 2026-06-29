@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Početna | Ansel</title>
+    <meta
+      name="description"
+      content="Početna stranica Ansela s brzim pregledom usluga, cijena, predložaka i kontakta."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="home-page">
+    <div class="cursor-light" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="pocetna.html" aria-label="Ansel početna">
+        <span class="brand-mark"
+          ><img src="assets/ansel-logo-mark.png" alt=""
+        /></span>
+        <span>Ansel</span>
+      </a>
+      <nav class="nav-links" aria-label="Glavna navigacija">
+        <a href="usluge.html">Usluge</a>
+        <a href="cjenik.html">Cjenik</a>
+        <a href="ugostiteljstvo.html">Za ugostiteljstvo</a>
+        <a href="predlosci.html">Predlošci</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a class="header-cta" href="kontakt.html">Zatraži ponudu</a>
+    </header>
+
+    <main>
+      <div
+        class="hero-stack"
+        aria-label="Primjeri web stranica u scroll animaciji"
+      >
+        <section class="intro section-shell">
+          <div class="morph-hero-copy">
+            <p class="eyebrow reveal">Web studio za lokalne biznise</p>
+            <h1 class="studio-title reveal">
+              Pretvaramo
+              <span class="inline-work-tiles hero-reel" aria-hidden="true">
+                <img src="assets/scroll-work-01.png" alt="" />
+                <img src="assets/scroll-work-02.png" alt="" />
+                <img src="assets/scroll-work-03.png" alt="" />
+                <img src="assets/scroll-work-05.png" alt="" />
+              </span>
+              ideje u web koji ljudi pamte.
+            </h1>
+            <div class="studio-hero-bottom reveal">
+              <p>Vaša priča. Vaša web stranica.</p>
+              <a class="button primary" href="kontakt.html">Započni projekt</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="reel-full section-shell">
+          <div class="reel-full__card" aria-hidden="true"></div>
+        </section>
+
+        <div class="reel-morph" aria-hidden="true">
+          <canvas class="reel-morph__canvas"></canvas>
+          <div class="morph-frame" aria-live="polite">
+            <img
+              class="morph-image active"
+              src="assets/scroll-work-01.png"
+              alt="Web primjer za građevinsku firmu"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-02.png"
+              alt="Web primjer za pastelnu slastičarnicu"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-03.png"
+              alt="Web primjer za luxury beauty studio"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-04.png"
+              alt="Web primjer za završne radove"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-05.png"
+              alt="Web primjer za video produkciju i portfolio"
+            />
+          </div>
+        </div>
+      </div>
+
+      <section class="studio-services section-shell" id="services">
+        <div class="studio-section-head reveal">
+          <p class="eyebrow"></p>
+          <h2>Dizajn privlači. Funkcionalnost prodaje.</h2>
+        </div>
+        <div class="studio-service-list">
+          <a class="studio-service reveal" href="usluge.html">
+            <span></span>
+            <strong>Izrada web stranica</strong>
+            <p>
+              Landing page, poslovni web i custom rješenja za ozbiljniji nastup.
+            </p>
+          </a>
+          <a class="studio-service reveal" href="predlosci.html">
+            <span></span>
+            <strong>Gotovi predlošci</strong>
+            <p>
+              Brz i povoljniji start kad želite profesionalan web za nekoliko
+              dana.
+            </p>
+          </a>
+          <a class="studio-service reveal" href="ugostiteljstvo.html">
+            <span></span>
+            <strong>Za ugostiteljstvo</strong>
+            <p>
+              QR cjenici i digitalni meniji za kafiće, restorane, barove i
+              lokale.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="studio-work section-shell" id="works">
+        <article class="work-card dark reveal">
+          <span>Za ugostitelje</span>
+          <h2>QR cjenik koji gosti odmah otvore na mobitelu.</h2>
+          <a href="ugostiteljstvo.html">Pogledaj uslugu</a>
+        </article>
+        <article class="work-card light reveal">
+          <span>Za nove obrte</span>
+          <h2>Web prisutnost bez velikog početnog troška.</h2>
+          <a href="predlosci.html">Pogledaj predloške</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Ansel</span>
+      <span>Frontend programiranje i izrada web stranica</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
