@@ -175,7 +175,7 @@ p {
 }
 
 h1 {
-  max-width: 11ch;
+  max-width: 13ch;
   margin-bottom: 1.35rem;
   font-size: clamp(3.25rem, 9vw, 6.9rem);
   line-height: 0.9;
@@ -813,6 +813,54 @@ h1 {
 
 .home-proof {
   padding-bottom: 6rem;
+}
+
+.seo-content {
+  padding: 0 0 6rem;
+}
+
+.seo-copy {
+  display: grid;
+  gap: 1rem;
+  max-width: 56rem;
+  margin-bottom: 1.5rem;
+}
+
+.seo-copy p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.seo-process {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.faq-section {
+  padding-bottom: 6rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-item {
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: rgba(255, 250, 242, 0.72);
+}
+
+.faq-item h3 {
+  margin-bottom: 0.6rem;
+}
+
+.faq-item p {
+  margin-bottom: 0;
+  color: var(--muted);
+  line-height: 1.65;
 }
 
 .studio-hero {

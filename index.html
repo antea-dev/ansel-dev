@@ -3,11 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ansel | Izrada web stranica za lokalne biznise</title>
+    <title>Izrada web stranica | Ansel web studio za firme i obrte</title>
     <meta
       name="description"
-      content="Ansel izrađuje moderne, brze i responzivne web stranice za obrte, lokalne biznise i firme s područja Balkana."
+      content="Izrada web stranica za obrte, firme i lokalne biznise. Ansel izrađuje brze, moderne i SEO optimizirane web stranice koje donose jasne upite."
     />
+    <link rel="canonical" href="https://ansel-dev.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="hr_HR" />
+    <meta property="og:site_name" content="Ansel" />
+    <meta property="og:title" content="Izrada web stranica | Ansel web studio" />
+    <meta
+      property="og:description"
+      content="Moderna izrada web stranica za obrte, firme i lokalne biznise: dizajn, responsive izvedba, SEO osnove, brzina i kontakt forme."
+    />
+    <meta property="og:url" content="https://ansel-dev.com/" />
+    <meta property="og:image" content="https://ansel-dev.com/assets/ansel-hero.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,11 +27,81 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Ansel",
+        "url": "https://ansel-dev.com/",
+        "image": "https://ansel-dev.com/assets/ansel-hero.png",
+        "email": "contact@ansel-dev.com",
+        "telephone": "+385992120831",
+        "areaServed": ["Hrvatska", "Bosna i Hercegovina", "Srbija", "Balkan"],
+        "serviceType": "Izrada web stranica",
+        "description": "Izrada web stranica za obrte, firme i lokalne biznise, uključujući dizajn, responsive izvedbu, SEO osnove i optimizaciju brzine.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Paketi za izradu web stranica",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Landing Page",
+              "price": "490",
+              "priceCurrency": "EUR"
+            },
+            {
+              "@type": "Offer",
+              "name": "Poslovna web stranica",
+              "price": "890",
+              "priceCurrency": "EUR"
+            },
+            {
+              "@type": "Offer",
+              "name": "Premium web stranica",
+              "price": "1490",
+              "priceCurrency": "EUR"
+            }
+          ]
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Koliko traje izrada web stranice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gotovi predlošci obično su spremni za 2 do 5 dana, dok custom web stranice najčešće traju od 1 do 4 tjedna, ovisno o broju podstranica, sadržaju i funkcionalnostima."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Što je uključeno u izradu web stranica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Izrada web stranice može uključivati dizajn, responzivnu izvedbu, kontakt formu, Google Maps, osnovnu SEO optimizaciju, optimizaciju brzine, pripremu sadržaja i povezivanje s domenom."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Može li web stranica biti optimizirana za Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Da. Svaka stranica može biti postavljena s tehničkim SEO osnovama, jasnom strukturom naslova, meta opisima, brzim učitavanjem i sadržajem koji cilja relevantne pretrage."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div class="cursor-light" aria-hidden="true"></div>
     <header class="site-header">
-      <a class="brand" href="pocetna.html" aria-label="Ansel početna">
+      <a class="brand" href="/" aria-label="Ansel početna">
         <span class="brand-mark"><img src="assets/ansel-logo-mark.png" alt="" /></span>
         <span>Ansel</span>
       </a>
@@ -36,11 +118,11 @@
     <main>
       <section class="hero section-shell">
         <div class="hero-copy">
-          <p class="eyebrow reveal">Frontend studio za lokalne biznise</p>
-          <h1 class="reveal">Web stranica koja izgleda ozbiljno, radi brzo i jasno vodi kupca do vas.</h1>
+          <p class="eyebrow reveal">Izrada web stranica za lokalne biznise</p>
+          <h1 class="reveal">Izrada web stranica koje izgledaju ozbiljno i donose jasne upite.</h1>
           <p class="hero-lead reveal">
-            Ansel izrađuje moderne web stranice za obrte, restorane, salone, ordinacije, trgovine i male firme
-            koje žele bolju online prisutnost bez kompliciranja.
+            Ansel izrađuje moderne, brze i responzivne web stranice za obrte, restorane, salone, ordinacije,
+            trgovine i male firme koje žele bolju online prisutnost bez kompliciranja.
           </p>
           <div class="hero-actions reveal">
             <a class="button primary" href="cjenik.html">Pogledaj pakete</a>
@@ -84,7 +166,7 @@
 
       <section class="section-shell split-section">
         <div>
-          <p class="eyebrow reveal">Početna informacija</p>
+          <p class="eyebrow reveal">Usluga izrade web stranica</p>
           <h2 class="section-title reveal">Tri načina da dobijete web stranicu koja vam stvarno treba.</h2>
         </div>
         <div class="route-grid">
@@ -106,6 +188,37 @@
         </div>
       </section>
 
+      <section class="section-shell seo-content">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SEO i izvedba</p>
+          <h2 class="section-title">Izrada web stranica za firme, obrte i lokalne usluge.</h2>
+        </div>
+        <div class="seo-copy reveal">
+          <p>
+            Dobra izrada web stranica nije samo lijep izgled. Stranica mora brzo učitavati, jasno objasniti
+            što nudite, prikazati se odlično na mobitelu i voditi posjetitelja prema kontaktu, rezervaciji ili upitu.
+          </p>
+          <p>
+            Zato svaki Ansel web uključuje responzivan dizajn, tehničke SEO osnove, jasnu strukturu sadržaja,
+            optimizirane pozive na akciju, kontakt formu i pripremu za Google pretraživanje.
+          </p>
+        </div>
+        <div class="feature-grid three-columns">
+          <article class="feature reveal">
+            <h3>Web za usluge</h3>
+            <p>Stranice za salone, ordinacije, majstore, savjetnike i lokalne tvrtke koje žele više kvalitetnih upita.</p>
+          </article>
+          <article class="feature reveal">
+            <h3>Web za ugostitelje</h3>
+            <p>Stranice, QR cjenici i digitalni meniji za restorane, kafiće, barove, bistroe i lokale.</p>
+          </article>
+          <article class="feature reveal">
+            <h3>Web za novi obrt</h3>
+            <p>Brz start s gotovim predloškom, osnovnim SEO postavkama, domenom, kontaktom i jasnim predstavljanjem ponude.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="section-shell home-proof">
         <div class="section-heading reveal">
           <p class="eyebrow">Za koga je Ansel</p>
@@ -123,6 +236,55 @@
           <article class="feature reveal">
             <h3>Firme koje rastu</h3>
             <p>Custom web, više podstranica, blog, integracije i održavanje kad trebate ozbiljniji nastup.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell seo-content">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Kako radimo</p>
+          <h2 class="section-title">Izrada web stranice od ideje do objave.</h2>
+        </div>
+        <div class="process-line seo-process">
+          <article class="process-step reveal">
+            <span>01</span>
+            <h3>Plan i struktura</h3>
+            <p>Dogovaramo cilj stranice, glavne usluge, publiku, pozive na akciju i ključne fraze koje kupci stvarno traže.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>02</span>
+            <h3>Dizajn i izrada</h3>
+            <p>Stranica se izrađuje responzivno za mobitel i desktop, s brzim učitavanjem, jasnim sadržajem i modernim izgledom.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>03</span>
+            <h3>SEO i objava</h3>
+            <p>Postavljaju se title oznake, meta opisi, sitemap, osnovni strukturirani podaci, kontakt forme i završne provjere.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell faq-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Česta pitanja</p>
+          <h2 class="section-title">Pitanja o izradi web stranica.</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <h3>Koliko traje izrada web stranice?</h3>
+            <p>Gotovi predlošci obično su spremni za 2-5 dana, a custom web stranice najčešće traju 1-4 tjedna, ovisno o sadržaju i funkcionalnostima.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Što je uključeno u izradu web stranica?</h3>
+            <p>Uključeni mogu biti dizajn, responzivna izvedba, kontakt forma, Google Maps, SEO osnove, optimizacija brzine i priprema za objavu.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Može li stranica biti optimizirana za Google?</h3>
+            <p>Da. Stranica se postavlja s jasnim naslovima, meta opisima, tehničkim SEO osnovama, brzim učitavanjem i sadržajem koji cilja relevantne pretrage.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Za koga je najbolja izrada web stranica preko Ansela?</h3>
+            <p>Najviše odgovara obrtima, manjim firmama, restoranima, salonima, ordinacijama, trgovinama i lokalnim uslužnim biznisima koji žele jasan i profesionalan web.</p>
           </article>
         </div>
       </section>
