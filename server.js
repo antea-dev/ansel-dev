@@ -42,6 +42,12 @@ const server = createServer(async (request, response) => {
       return;
     }
 
+    if (url.pathname === "/index.html" || url.pathname === "/pocetna.html") {
+      response.writeHead(301, { Location: "/" });
+      response.end();
+      return;
+    }
+
     await serveStatic(url.pathname, response, request.method === "HEAD");
   } catch (error) {
     console.error(error);
@@ -91,10 +97,16 @@ async function serveStatic(pathname, response, headOnly) {
     return;
   }
 
-  response.writeHead(200, {
+  const headers = {
     "Content-Type": mimeTypes[extension],
     "X-Content-Type-Options": "nosniff"
-  });
+  };
+
+  if (![".html", ".xml", ".txt"].includes(extension)) {
+    headers["Cache-Control"] = "public, max-age=86400";
+  }
+
+  response.writeHead(200, headers);
 
   if (headOnly) {
     response.end();
