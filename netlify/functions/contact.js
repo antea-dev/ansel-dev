@@ -77,9 +77,15 @@ async function sendSmtpMail({ from, to, data }) {
   const secure = process.env.SMTP_SECURE === "true" || smtpPort === 465;
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
+  const missingConfig = [];
 
-  if (!host || !user || !pass || !from || pass === "UPISI_GMAIL_APP_PASSWORD_OVDJE") {
-    throw new Error("SMTP_CONFIG_MISSING");
+  if (!host) missingConfig.push("SMTP_HOST");
+  if (!user) missingConfig.push("SMTP_USER");
+  if (!pass || pass === "UPISI_GMAIL_APP_PASSWORD_OVDJE") missingConfig.push("SMTP_PASS");
+  if (!from) missingConfig.push("MAIL_FROM");
+
+  if (missingConfig.length) {
+    throw new Error(`SMTP_CONFIG_MISSING:${missingConfig.join(",")}`);
   }
 
   const client = new SmtpClient({ host, port: smtpPort, secure });
@@ -218,8 +224,11 @@ function encodeHeader(value) {
 }
 
 function getPublicErrorMessage(error) {
-  if (error?.message === "SMTP_CONFIG_MISSING") {
-    return "Slanje maila jos nije podeseno. Potrebno je dodati SMTP podatke u Netlify environment variables.";
+  if (String(error?.message || "").startsWith("SMTP_CONFIG_MISSING")) {
+    const missing = String(error.message).split(":")[1];
+    return missing
+      ? `Slanje maila jos nije podeseno. Nedostaje: ${missing}.`
+      : "Slanje maila jos nije podeseno. Potrebno je dodati SMTP podatke u Netlify environment variables.";
   }
 
   if (String(error?.message || "").startsWith("SMTP error")) {
