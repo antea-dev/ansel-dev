@@ -134,7 +134,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="home-page">
     <div class="cursor-light" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href="/" aria-label="Ansel početna">
@@ -164,6 +164,66 @@
     </header>
 
     <main>
+      <div
+        class="hero-stack"
+        aria-label="Primjeri web stranica u scroll animaciji"
+      >
+        <section class="intro section-shell">
+          <div class="morph-hero-copy">
+            <p class="eyebrow reveal">Ansel web studio</p>
+            <h1 class="studio-title reveal">
+              Pretvaramo
+              <span class="inline-work-tiles hero-reel" aria-hidden="true">
+                <img src="assets/scroll-work-01.png" alt="" />
+                <img src="assets/scroll-work-02.png" alt="" />
+                <img src="assets/scroll-work-03.png" alt="" />
+                <img src="assets/scroll-work-05.png" alt="" />
+              </span>
+              ideje u web koji ljudi pamte.
+            </h1>
+            <div class="studio-hero-bottom reveal">
+              <p>Vaša priča. Vaša web stranica.</p>
+              <a class="button primary" href="kontakt.html">Započni projekt</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="reel-full section-shell">
+          <div class="reel-full__card" aria-hidden="true"></div>
+        </section>
+
+        <div class="reel-morph" aria-hidden="true">
+          <canvas class="reel-morph__canvas"></canvas>
+          <div class="morph-frame" aria-live="polite">
+            <img
+              class="morph-image active"
+              src="assets/scroll-work-01.png"
+              alt="Web primjer za građevinsku firmu"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-02.png"
+              alt="Web primjer za pastelnu slastičarnicu"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-03.png"
+              alt="Web primjer za luxury beauty studio"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-04.png"
+              alt="Web primjer za završne radove"
+            />
+            <img
+              class="morph-image"
+              src="assets/scroll-work-05.png"
+              alt="Web primjer za video produkciju i portfolio"
+            />
+          </div>
+        </div>
+      </div>
+
       <section class="hero section-shell">
         <div class="hero-copy">
           <p class="eyebrow reveal">Ansel web studio</p>
