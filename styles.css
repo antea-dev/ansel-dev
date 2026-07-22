@@ -749,6 +749,31 @@ h1 {
   padding-bottom: 3rem;
 }
 
+.photo-partner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.45rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: rgba(255, 250, 242, 0.78);
+}
+
+.photo-partner h2 {
+  max-width: 16ch;
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.9rem, 4vw, 3.2rem);
+  line-height: 0.98;
+}
+
+.photo-partner p:last-child {
+  max-width: 45rem;
+  margin-bottom: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
 .contact-card {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -1440,6 +1465,7 @@ h1 {
   .split-section,
   .sale-template,
   .template-inner,
+  .photo-partner,
   .contact-card {
     grid-template-columns: 1fr;
   }
@@ -1747,6 +1773,14 @@ h1 {
 
   .contact-card {
     gap: 1.25rem;
+  }
+
+  .photo-partner {
+    padding: 1.05rem;
+  }
+
+  .photo-partner .button {
+    width: 100%;
   }
 
   .template-market {
